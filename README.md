@@ -15,8 +15,6 @@
 - 🎓 3rd-year **AI & ML** student at **Sri Eshwar College of Engineering** (2024–2028) · CGPA 8.25 (4th sem)
 - 💻 Primary language: **C++**
 - 🤖 I build **applied GenAI systems**: multi-agent workflows, RAG pipelines, coding agents, and multilingual voice AI
-- 💼 **Agentic AI Internship, AlgoTutor** (2026): designing AI agents that understand requests, make decisions, and perform multi-step tasks
-- 💃 Outside tech: dancing and movies
 
 ---
 
