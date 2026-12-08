@@ -2,7 +2,7 @@
 <h3 align="center">AI & ML Engineering Student · Building Multi-Agent Systems, RAG Pipelines & Voice AI</h3>
 
 <p align="center">
-  <a href="https://suryaprabhaportfolio.netlify.app/](https://suryaprabhap.github.io/surya-portfolio/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=netlify&logoColor=white" /></a>
+  <a href="https://suryaprabhap.github.io/surya-portfolio/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=netlify&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/surya-prabha-p-8a4846333"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:suryaprabha.p2024aiml@sece.ac.in"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://leetcode.com/u/suryaprabha25/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
